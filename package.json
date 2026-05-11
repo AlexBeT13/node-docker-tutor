@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-docker-tutor",
+  "version": "1.0.0",
+  "description": "Node.js Docker tutorial app",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
